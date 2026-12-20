@@ -1,0 +1,18 @@
+# Client data is confidential: never commit it
+data/
+business/
+*.pkl
+*.parquet
+sales_rows*.csv
+invoice_head*.csv
+promo_details*.csv
+# generated files that embed client aggregates
+platform/ArteDrink_Platform_v8.html
+platform/model_predictions.json
+platform/_data_check.json
+*.zip
+analysis/*.csv
+analysis/*.png
+__pycache__/
+# analysis scripts are kept local only
+analysis/
